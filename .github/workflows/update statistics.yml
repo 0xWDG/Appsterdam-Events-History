@@ -1,0 +1,28 @@
+name: Update statistics
+on:
+  workflow_dispatch:
+  schedule:
+    # Run every day of the week at 21:00 AMS Time
+    - cron: '0 20 * * *'
+jobs:
+  build:
+    runs-on: ubuntu-latest   
+    steps:
+    - uses: actions/checkout@v2
+    - name: Set up Swift
+      uses: swift-actions/setup-swift@v2
+      with:
+        swift-version: "5.9"
+    - name: Update statistics
+      run: swift run generate-history
+    - name: Generate iCalendar
+      run: swift run generate-calendar
+    - name: Setup github environment
+      run: |
+        git config --global user.name "${GITHUB_ACTOR}"
+        git config --global user.email "${GITHUB_ACTOR}@users.noreply.github.com"
+    - name: push to Github
+      run: |
+        git add . --all
+        git commit -m "Automatic Deploy action `date`."
+        git push origin HEAD:main --force
