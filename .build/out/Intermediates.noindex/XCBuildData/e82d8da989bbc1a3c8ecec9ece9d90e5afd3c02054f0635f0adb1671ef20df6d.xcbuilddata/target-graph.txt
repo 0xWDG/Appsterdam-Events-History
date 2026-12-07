@@ -1,4 +1,0 @@
-Target dependency graph (2 targets)
-Target 'generate-calendar-product' in project 'AppsterdamEventsHistory'
-➜ Explicit dependency on target 'EventData' in project 'AppsterdamEventsHistory'
-Target 'EventData' in project 'AppsterdamEventsHistory' (no dependencies)
