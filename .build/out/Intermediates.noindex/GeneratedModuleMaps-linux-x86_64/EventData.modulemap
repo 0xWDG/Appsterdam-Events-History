@@ -1,0 +1,4 @@
+module EventData {
+header "EventData-Swift.h"
+export *
+}

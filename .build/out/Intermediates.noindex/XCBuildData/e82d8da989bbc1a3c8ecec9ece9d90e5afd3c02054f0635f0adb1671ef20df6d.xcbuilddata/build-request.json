@@ -1,0 +1,128 @@
+{
+  "buildCommand" : {
+    "command" : "build",
+    "skipDependencies" : false,
+    "style" : "buildOnly"
+  },
+  "configuredTargets" : [
+    {
+      "guid" : "PACKAGE-PRODUCT:appsterdam-events-history_generate-calendar.generate-calendar",
+      "parameters" : {
+        "action" : "build",
+        "activeRunDestination" : {
+          "disableOnlyActiveArch" : false,
+          "hostTargetedPlatform" : null,
+          "platform" : "linux",
+          "sdk" : "linux",
+          "sdkVariant" : null,
+          "supportedArchitectures" : [
+
+          ],
+          "targetArchitecture" : "x86_64"
+        },
+        "arenaInfo" : {
+          "buildIntermediatesPath" : "/home/runner/work/Appsterdam-Events-History/Appsterdam-Events-History/.build/out/Intermediates.noindex",
+          "buildProductsPath" : "/home/runner/work/Appsterdam-Events-History/Appsterdam-Events-History/.build/out/Products",
+          "derivedDataPath" : "/home/runner/work/Appsterdam-Events-History/Appsterdam-Events-History/.build/out",
+          "indexDataStoreFolderPath" : "/home/runner/work/Appsterdam-Events-History/Appsterdam-Events-History/.build/out",
+          "indexEnableDataStore" : false,
+          "indexPCHPath" : "/home/runner/work/Appsterdam-Events-History/Appsterdam-Events-History/.build/out",
+          "pchPath" : "/home/runner/work/Appsterdam-Events-History/Appsterdam-Events-History/.build/out/PCH"
+        },
+        "configurationName" : "Debug",
+        "overrides" : {
+          "synthesized" : {
+            "table" : {
+              "ADD_TOOLCHAIN_CONCURRENCY_BACK_DEPLOY_RPATH" : "YES",
+              "ADD_TOOLCHAIN_SPAN_BACK_DEPLOY_RPATH" : "YES",
+              "CLANG_COVERAGE_MAPPING" : "NO",
+              "CLANG_OMIT_FRAME_POINTERS" : "NO",
+              "COLOR_DIAGNOSTICS" : "YES",
+              "DEAD_CODE_STRIPPING" : "YES",
+              "LM_SKIP_METADATA_EXTRACTION" : "YES",
+              "ONLY_ACTIVE_ARCH" : "YES",
+              "OTHER_CFLAGS" : "$(inherited)",
+              "OTHER_CFLAGS[__destination_platform=YES]" : "$(inherited)",
+              "OTHER_CPLUSPLUSFLAGS" : "$(inherited)",
+              "OTHER_CPLUSPLUSFLAGS[__destination_platform=YES]" : "$(inherited)",
+              "OTHER_LDFLAGS" : "$(inherited) $(OTHER_LDFLAGS_SWIFTC_LINKER_DRIVER_$(LINKER_DRIVER))",
+              "OTHER_LDFLAGS[__destination_platform=YES]" : "$(inherited)",
+              "OTHER_LDFLAGS_SWIFTC_LINKER_DRIVER_swiftc" : "$(inherited)",
+              "OTHER_LDFLAGS_SWIFTC_LINKER_DRIVER_swiftc[__destination_platform=YES]" : "$(inherited)",
+              "OTHER_SWIFT_FLAGS" : "$(inherited)",
+              "OTHER_SWIFT_FLAGS[__destination_platform=YES]" : "$(inherited)",
+              "STRIP_INSTALLED_PRODUCT" : "NO",
+              "SWIFT_FORCE_STATIC_LINK_STDLIB" : "NO",
+              "SWIFT_OMIT_FRAME_POINTERS" : "NO",
+              "TOOLCHAINS" : "org.swift.swift $(inherited)"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "continueBuildingAfterErrors" : false,
+  "dependencyScope" : "workspace",
+  "enableIndexBuildArena" : false,
+  "hideShellScriptEnvironment" : true,
+  "parameters" : {
+    "action" : "build",
+    "activeRunDestination" : {
+      "disableOnlyActiveArch" : false,
+      "hostTargetedPlatform" : null,
+      "platform" : "linux",
+      "sdk" : "linux",
+      "sdkVariant" : null,
+      "supportedArchitectures" : [
+
+      ],
+      "targetArchitecture" : "x86_64"
+    },
+    "arenaInfo" : {
+      "buildIntermediatesPath" : "/home/runner/work/Appsterdam-Events-History/Appsterdam-Events-History/.build/out/Intermediates.noindex",
+      "buildProductsPath" : "/home/runner/work/Appsterdam-Events-History/Appsterdam-Events-History/.build/out/Products",
+      "derivedDataPath" : "/home/runner/work/Appsterdam-Events-History/Appsterdam-Events-History/.build/out",
+      "indexDataStoreFolderPath" : "/home/runner/work/Appsterdam-Events-History/Appsterdam-Events-History/.build/out",
+      "indexEnableDataStore" : false,
+      "indexPCHPath" : "/home/runner/work/Appsterdam-Events-History/Appsterdam-Events-History/.build/out",
+      "pchPath" : "/home/runner/work/Appsterdam-Events-History/Appsterdam-Events-History/.build/out/PCH"
+    },
+    "configurationName" : "Debug",
+    "overrides" : {
+      "synthesized" : {
+        "table" : {
+          "ADD_TOOLCHAIN_CONCURRENCY_BACK_DEPLOY_RPATH" : "YES",
+          "ADD_TOOLCHAIN_SPAN_BACK_DEPLOY_RPATH" : "YES",
+          "CLANG_COVERAGE_MAPPING" : "NO",
+          "CLANG_OMIT_FRAME_POINTERS" : "NO",
+          "COLOR_DIAGNOSTICS" : "YES",
+          "DEAD_CODE_STRIPPING" : "YES",
+          "LM_SKIP_METADATA_EXTRACTION" : "YES",
+          "ONLY_ACTIVE_ARCH" : "YES",
+          "OTHER_CFLAGS" : "$(inherited)",
+          "OTHER_CFLAGS[__destination_platform=YES]" : "$(inherited)",
+          "OTHER_CPLUSPLUSFLAGS" : "$(inherited)",
+          "OTHER_CPLUSPLUSFLAGS[__destination_platform=YES]" : "$(inherited)",
+          "OTHER_LDFLAGS" : "$(inherited) $(OTHER_LDFLAGS_SWIFTC_LINKER_DRIVER_$(LINKER_DRIVER))",
+          "OTHER_LDFLAGS[__destination_platform=YES]" : "$(inherited)",
+          "OTHER_LDFLAGS_SWIFTC_LINKER_DRIVER_swiftc" : "$(inherited)",
+          "OTHER_LDFLAGS_SWIFTC_LINKER_DRIVER_swiftc[__destination_platform=YES]" : "$(inherited)",
+          "OTHER_SWIFT_FLAGS" : "$(inherited)",
+          "OTHER_SWIFT_FLAGS[__destination_platform=YES]" : "$(inherited)",
+          "STRIP_INSTALLED_PRODUCT" : "NO",
+          "SWIFT_FORCE_STATIC_LINK_STDLIB" : "NO",
+          "SWIFT_OMIT_FRAME_POINTERS" : "NO",
+          "TOOLCHAINS" : "org.swift.swift $(inherited)"
+        }
+      }
+    }
+  },
+  "recordBuildBacktraces" : false,
+  "schedulerLaneWidthOverride" : 4,
+  "schemeCommand" : "launch",
+  "showNonLoggedProgress" : true,
+  "useDryRun" : false,
+  "useImplicitDependencies" : false,
+  "useLegacyBuildLocations" : false,
+  "useParallelTargets" : true
+}
