@@ -9,10 +9,6 @@ jobs:
     runs-on: ubuntu-latest   
     steps:
     - uses: actions/checkout@v2
-    - name: Set up Swift
-      uses: swift-actions/setup-swift@v2
-      with:
-        swift-version: "5.9"
     - name: Update statistics
       run: swift run generate-history
     - name: Generate iCalendar
