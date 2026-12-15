@@ -58,11 +58,7 @@ public struct Event: Decodable {
         icon = try container.decode(String.self, forKey: .icon)
         latitude = try container.decode(String.self, forKey: .latitude)
         longitude = try container.decode(String.self, forKey: .longitude)
-        if let number = try? container.decode(Int.self, forKey: .attendees) {
-            attendees = number
-        } else {
-            attendees = Int(try container.decode(String.self, forKey: .attendees)) ?? 0
-        }
+        attendees = Int(try container.decode(String.self, forKey: .attendees)) ?? 0
     }
 
     /// Returns the start and end date components used by the generators.
