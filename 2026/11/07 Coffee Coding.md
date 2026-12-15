@@ -3,7 +3,7 @@ Held at 2026-11-07 at The Coffee Room with 2 Appsterdammers.
 
 |Key|Value
 |---|---|
-|id|[gndhztyjcpbkb](https://www.meetup.com/appsterdam/events/gndhztyjcpbkb/)|
+|id|[317031706](https://www.meetup.com/appsterdam/events/317031706/)|
 |name|Coffee Coding|
 |organizer|Dániel Varga, Maike Warner|
 |attendees|2|

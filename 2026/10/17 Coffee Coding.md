@@ -1,12 +1,12 @@
 # Coffee Coding
-Held at 2026-10-17 at The Coffee Room with 2 Appsterdammers.
+Held at 2026-10-17 at The Coffee Room with 3 Appsterdammers.
 
 |Key|Value
 |---|---|
-|id|[gndhztyjcnbwb](https://www.meetup.com/appsterdam/events/gndhztyjcnbwb/)|
+|id|[316732197](https://www.meetup.com/appsterdam/events/316732197/)|
 |name|Coffee Coding|
 |organizer|Dániel Varga, Maike Warner|
-|attendees|2|
+|attendees|3|
 |begin date|2026-10-17|
 |end date|2026-10-17|
 |price|0|

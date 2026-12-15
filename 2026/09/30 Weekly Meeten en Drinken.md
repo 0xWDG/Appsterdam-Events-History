@@ -1,12 +1,12 @@
 # Weekly Meeten en Drinken
-Held at 2026-09-30 at Cafe Bax with 3 Appsterdammers.
+Held at 2026-09-30 at Cafe Bax with 5 Appsterdammers.
 
 |Key|Value
 |---|---|
 |id|[312986112](https://www.meetup.com/appsterdam/events/312986112/)|
 |name|Weekly Meeten en Drinken|
 |organizer|Wesley de Groot|
-|attendees|3|
+|attendees|5|
 |begin date|2026-09-30|
 |end date|2026-09-30|
 |price|0|

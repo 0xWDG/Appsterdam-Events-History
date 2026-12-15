@@ -32,7 +32,7 @@ public struct Event: Decodable {
     /// Icon identifier used by the source application.
     public let icon: String
     /// Number of attendees reported by the API.
-    public let attendees: String
+    public let attendees: Int
     /// Venue latitude as provided by the API.
     public let latitude: String
     /// Venue longitude as provided by the API.
