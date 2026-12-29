@@ -1,12 +1,12 @@
 # Weekend Fun: This is Holland + A'DAM Lookout
-Held at 2026-12-20 at THIS IS HOLLAND with 3 Appsterdammers.
+Held at 2026-12-20 at THIS IS HOLLAND with 5 Appsterdammers.
 
 |Key|Value
 |---|---|
 |id|[317071112](https://www.meetup.com/appsterdam/events/317071112/)|
 |name|Weekend Fun: This is Holland + A'DAM Lookout|
 |organizer|Wesley de Groot, Jake|
-|attendees|3|
+|attendees|5|
 |begin date|2026-12-20|
 |end date|2026-12-20|
 |price|0|

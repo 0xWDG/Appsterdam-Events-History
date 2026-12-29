@@ -13,25 +13,26 @@ X-WR-TIMEZONE:Europe/Amsterdam
 REFRESH-INTERVAL;VALUE=DURATION:PT24H
 X-PUBLISHED-TTL:PT24H
 BEGIN:VEVENT
-UID:f466e980c9dda6cdad6088812f11ef47@events.appsterdam.rs
+UID:76fac81c17c8fe9eca34895929e1ea32@events.appsterdam.rs
 SUMMARY:Weekly Meeten en Drinken
 DESCRIPTION:Ahoy\, fellow Appsterdammers!\nIf you feel like it's time to start slowly getting used to being social again\, maybe you'd like to warm up with your fellow makers\, nerds\, and other technology enthusiasts\, who might better understand your specific interests and social style.\nJoin us in the cozy cafe where Appsterdam was born\, at an earlier than usual time\, to enjoy their legendary terrace and its ongoing attempts to comply with an ever-shifting landscape of rules — something many App Makers will understand!\nYes\, even after ten long years and a pandemic\, this is still the place for you to meet your fellow Appsterdammers\, get to know members of the community\, meet a potential business partner\, bring your app to share with others\, exchange ideas with like-minded people... No talks are ever scheduled and everyone is always welcome to join.\nBe sure to ask the waitress/waiter about their seasonal beers and grab a snack to share with your friends. All Appsterdammers get 10% off the entire bill\, so order whatever you want to eat/drink. Then sit back and enjoy the company of your peers.\nThe day is always Wednesday. The place is always [Café Bax](http://www.cafebax.nl/). The time\, for now\, is 19:00.\nPlease note: It's a very casual event so people often don't RSVP or show up exactly on time. But don't fear\, you can always find Appsterdammers at this event! Not sure you're in the right place? Just ask the staff!
-DTSTART:20261216T190000
-DTEND:20261216T220000
+DTSTART:20261230T190000
+DTEND:20261230T220000
 LOCATION:Ten Katestraat 119\, Amsterdam
 CLASS:PUBLIC
 STATUS:CONFIRMED
 ORGANIZER;CN="Wesley de Groot":MAILTO:Wesley@appsterdam.rs
 ATTENDEE;PARTSTAT=ACCEPTED;RSVP=TRUE;CN="Wesley de Groot":MAILTO:Wesley@appsterdam.rs
+ATTENDEE;PARTSTAT=ACCEPTED;RSVP=TRUE;CN="Attendee 0":MAILTO:0@attendee.appsterdam.rs
 CATEGORIES:Appsterdam Events
-URL:https://meetup.com/appsterdam/events/312986140
+URL:https://meetup.com/appsterdam/events/312986145
 END:VEVENT
 BEGIN:VEVENT
-UID:89989da1cd98960e25b26ed52d8ceb95@events.appsterdam.rs
+UID:cbcfa68997784b34cd6714c3dd671f96@events.appsterdam.rs
 SUMMARY:Coffee Coding
 DESCRIPTION:Whether you are a seasoned programmer or learning to code Apps\, wouldn’t it be cool to run by your challenge with another programmer when you get stuck? Or you have questions\, or simply want to be in the environment of other like-minded friends while you work on your project?\n\nWelcome to Appsterdam.\n\nBring your laptop and get feedback\, encouragement and support\, no matter what level you are at.\n\nShare and contribute. Get guidance. Feel good.\n\nAll levels are welcome\, so don’t be shy.\n\nIn the future we plan to have break-out sessions where we will have short talks on valuable topics and also conduct mini-hackathons where all of us get to participate and learn together.\n\nMaike and Daniel are super committed to have an inspired group.\n\nWe start at 9:30 and end at 11:30 sharp\, so some a bit closer to 9:30 to make sure you get the help you desire.\n\nJust ask and maybe we can help you with:\n\n• Android Development\n\n• iOS Development\n\n• Flutter Development\n\n• C++\n\n• JavaScript\n\n• Python\n\n• Rust\n\n• UX/UI Design (Adobe XD\, Balsamiq\, Keynote\, Sketch\, Figma)
-DTSTART:20261219T093000
-DTEND:20261219T113000
+DTSTART:20270102T093000
+DTEND:20270102T113000
 LOCATION:Kinkerstraat 110\, Amsterdam
 CLASS:PUBLIC
 STATUS:CONFIRMED
@@ -40,7 +41,53 @@ ATTENDEE;PARTSTAT=ACCEPTED;RSVP=TRUE;CN="Dániel Varga":MAILTO:Dániel@appsterda
 ATTENDEE;PARTSTAT=ACCEPTED;RSVP=TRUE;CN="Maike Warner":MAILTO:Maike@appsterdam.rs
 ATTENDEE;PARTSTAT=ACCEPTED;RSVP=TRUE;CN="Attendee 0":MAILTO:0@attendee.appsterdam.rs
 CATEGORIES:Appsterdam Events
-URL:https://meetup.com/appsterdam/events/317564219
+URL:https://meetup.com/appsterdam/events/317808093
+END:VEVENT
+BEGIN:VEVENT
+UID:94fdb226fa9b8aafcb918df56fc67b45@events.appsterdam.rs
+SUMMARY:Weekly Meeten en Drinken
+DESCRIPTION:Ahoy\, fellow Appsterdammers!\nIf you feel like it's time to start slowly getting used to being social again\, maybe you'd like to warm up with your fellow makers\, nerds\, and other technology enthusiasts\, who might better understand your specific interests and social style.\nJoin us in the cozy cafe where Appsterdam was born\, at an earlier than usual time\, to enjoy their legendary terrace and its ongoing attempts to comply with an ever-shifting landscape of rules — something many App Makers will understand!\nYes\, even after ten long years and a pandemic\, this is still the place for you to meet your fellow Appsterdammers\, get to know members of the community\, meet a potential business partner\, bring your app to share with others\, exchange ideas with like-minded people... No talks are ever scheduled and everyone is always welcome to join.\nBe sure to ask the waitress/waiter about their seasonal beers and grab a snack to share with your friends. All Appsterdammers get 10% off the entire bill\, so order whatever you want to eat/drink. Then sit back and enjoy the company of your peers.\nThe day is always Wednesday. The place is always [Café Bax](http://www.cafebax.nl/). The time\, for now\, is 19:00.\nPlease note: It's a very casual event so people often don't RSVP or show up exactly on time. But don't fear\, you can always find Appsterdammers at this event! Not sure you're in the right place? Just ask the staff!
+DTSTART:20270106T190000
+DTEND:20270106T220000
+LOCATION:Ten Katestraat 119\, Amsterdam
+CLASS:PUBLIC
+STATUS:CONFIRMED
+ORGANIZER;CN="Wesley de Groot":MAILTO:Wesley@appsterdam.rs
+ATTENDEE;PARTSTAT=ACCEPTED;RSVP=TRUE;CN="Wesley de Groot":MAILTO:Wesley@appsterdam.rs
+CATEGORIES:Appsterdam Events
+URL:https://meetup.com/appsterdam/events/317863612
+END:VEVENT
+BEGIN:VEVENT
+UID:ad0fdd95b8e074348a497e13d6881cfb@events.appsterdam.rs
+SUMMARY:Coffee Coding
+DESCRIPTION:Whether you are a seasoned programmer or learning to code Apps\, wouldn’t it be cool to run by your challenge with another programmer when you get stuck? Or you have questions\, or simply want to be in the environment of other like-minded friends while you work on your project?\n\nWelcome to Appsterdam.\n\nBring your laptop and get feedback\, encouragement and support\, no matter what level you are at.\n\nShare and contribute. Get guidance. Feel good.\n\nAll levels are welcome\, so don’t be shy.\n\nIn the future we plan to have break-out sessions where we will have short talks on valuable topics and also conduct mini-hackathons where all of us get to participate and learn together.\n\nMaike and Daniel are super committed to have an inspired group.\n\nWe start at 9:30 and end at 11:30 sharp\, so some a bit closer to 9:30 to make sure you get the help you desire.\n\nJust ask and maybe we can help you with:\n\n• Android Development\n\n• iOS Development\n\n• Flutter Development\n\n• C++\n\n• JavaScript\n\n• Python\n\n• Rust\n\n• UX/UI Design (Adobe XD\, Balsamiq\, Keynote\, Sketch\, Figma)
+DTSTART:20270109T093000
+DTEND:20270109T113000
+LOCATION:Kinkerstraat 110\, Amsterdam
+CLASS:PUBLIC
+STATUS:CONFIRMED
+ORGANIZER;CN="Dániel Varga":MAILTO:Dániel@appsterdam.rs
+ATTENDEE;PARTSTAT=ACCEPTED;RSVP=TRUE;CN="Dániel Varga":MAILTO:Dániel@appsterdam.rs
+ATTENDEE;PARTSTAT=ACCEPTED;RSVP=TRUE;CN="Maike Warner":MAILTO:Maike@appsterdam.rs
+ATTENDEE;PARTSTAT=ACCEPTED;RSVP=TRUE;CN="Attendee 0":MAILTO:0@attendee.appsterdam.rs
+CATEGORIES:Appsterdam Events
+URL:https://meetup.com/appsterdam/events/317895026
+END:VEVENT
+BEGIN:VEVENT
+UID:ee56fce5ceb04b1347293550b46a1ed4@events.appsterdam.rs
+SUMMARY:Weekly Meeten en Drinken
+DESCRIPTION:Ahoy\, fellow Appsterdammers!\nIf you feel like it's time to start slowly getting used to being social again\, maybe you'd like to warm up with your fellow makers\, nerds\, and other technology enthusiasts\, who might better understand your specific interests and social style.\nJoin us in the cozy cafe where Appsterdam was born\, at an earlier than usual time\, to enjoy their legendary terrace and its ongoing attempts to comply with an ever-shifting landscape of rules — something many App Makers will understand!\nYes\, even after ten long years and a pandemic\, this is still the place for you to meet your fellow Appsterdammers\, get to know members of the community\, meet a potential business partner\, bring your app to share with others\, exchange ideas with like-minded people... No talks are ever scheduled and everyone is always welcome to join.\nBe sure to ask the waitress/waiter about their seasonal beers and grab a snack to share with your friends. All Appsterdammers get 10% off the entire bill\, so order whatever you want to eat/drink. Then sit back and enjoy the company of your peers.\nThe day is always Wednesday. The place is always [Café Bax](http://www.cafebax.nl/). The time\, for now\, is 19:00.\nPlease note: It's a very casual event so people often don't RSVP or show up exactly on time. But don't fear\, you can always find Appsterdammers at this event! Not sure you're in the right place? Just ask the staff!
+DTSTART:20261223T190000
+DTEND:20261223T220000
+LOCATION:Ten Katestraat 119\, Amsterdam
+CLASS:PUBLIC
+STATUS:CONFIRMED
+ORGANIZER;CN="Wesley de Groot":MAILTO:Wesley@appsterdam.rs
+ATTENDEE;PARTSTAT=ACCEPTED;RSVP=TRUE;CN="Wesley de Groot":MAILTO:Wesley@appsterdam.rs
+ATTENDEE;PARTSTAT=ACCEPTED;RSVP=TRUE;CN="Attendee 0":MAILTO:0@attendee.appsterdam.rs
+ATTENDEE;PARTSTAT=ACCEPTED;RSVP=TRUE;CN="Attendee 1":MAILTO:1@attendee.appsterdam.rs
+CATEGORIES:Appsterdam Events
+URL:https://meetup.com/appsterdam/events/312986144
 END:VEVENT
 BEGIN:VEVENT
 UID:e579348e60274bd516c93113d8dd845a@events.appsterdam.rs
@@ -55,22 +102,42 @@ ORGANIZER;CN="Wesley de Groot":MAILTO:Wesley@appsterdam.rs
 ATTENDEE;PARTSTAT=ACCEPTED;RSVP=TRUE;CN="Wesley de Groot":MAILTO:Wesley@appsterdam.rs
 ATTENDEE;PARTSTAT=ACCEPTED;RSVP=TRUE;CN="Jake":MAILTO:Jake@appsterdam.rs
 ATTENDEE;PARTSTAT=ACCEPTED;RSVP=TRUE;CN="Attendee 0":MAILTO:0@attendee.appsterdam.rs
+ATTENDEE;PARTSTAT=ACCEPTED;RSVP=TRUE;CN="Attendee 1":MAILTO:1@attendee.appsterdam.rs
+ATTENDEE;PARTSTAT=ACCEPTED;RSVP=TRUE;CN="Attendee 2":MAILTO:2@attendee.appsterdam.rs
 CATEGORIES:Appsterdam Events
 URL:https://meetup.com/appsterdam/events/317071112
 END:VEVENT
 BEGIN:VEVENT
-UID:ee56fce5ceb04b1347293550b46a1ed4@events.appsterdam.rs
+UID:89989da1cd98960e25b26ed52d8ceb95@events.appsterdam.rs
+SUMMARY:Coffee Coding
+DESCRIPTION:Whether you are a seasoned programmer or learning to code Apps\, wouldn’t it be cool to run by your challenge with another programmer when you get stuck? Or you have questions\, or simply want to be in the environment of other like-minded friends while you work on your project?\n\nWelcome to Appsterdam.\n\nBring your laptop and get feedback\, encouragement and support\, no matter what level you are at.\n\nShare and contribute. Get guidance. Feel good.\n\nAll levels are welcome\, so don’t be shy.\n\nIn the future we plan to have break-out sessions where we will have short talks on valuable topics and also conduct mini-hackathons where all of us get to participate and learn together.\n\nMaike and Daniel are super committed to have an inspired group.\n\nWe start at 9:30 and end at 11:30 sharp\, so some a bit closer to 9:30 to make sure you get the help you desire.\n\nJust ask and maybe we can help you with:\n\n• Android Development\n\n• iOS Development\n\n• Flutter Development\n\n• C++\n\n• JavaScript\n\n• Python\n\n• Rust\n\n• UX/UI Design (Adobe XD\, Balsamiq\, Keynote\, Sketch\, Figma)
+DTSTART:20261219T093000
+DTEND:20261219T113000
+LOCATION:Kinkerstraat 110\, Amsterdam
+CLASS:PUBLIC
+STATUS:CONFIRMED
+ORGANIZER;CN="Dániel Varga":MAILTO:Dániel@appsterdam.rs
+ATTENDEE;PARTSTAT=ACCEPTED;RSVP=TRUE;CN="Dániel Varga":MAILTO:Dániel@appsterdam.rs
+ATTENDEE;PARTSTAT=ACCEPTED;RSVP=TRUE;CN="Maike Warner":MAILTO:Maike@appsterdam.rs
+ATTENDEE;PARTSTAT=ACCEPTED;RSVP=TRUE;CN="Attendee 0":MAILTO:0@attendee.appsterdam.rs
+ATTENDEE;PARTSTAT=ACCEPTED;RSVP=TRUE;CN="Attendee 1":MAILTO:1@attendee.appsterdam.rs
+CATEGORIES:Appsterdam Events
+URL:https://meetup.com/appsterdam/events/317564219
+END:VEVENT
+BEGIN:VEVENT
+UID:f466e980c9dda6cdad6088812f11ef47@events.appsterdam.rs
 SUMMARY:Weekly Meeten en Drinken
 DESCRIPTION:Ahoy\, fellow Appsterdammers!\nIf you feel like it's time to start slowly getting used to being social again\, maybe you'd like to warm up with your fellow makers\, nerds\, and other technology enthusiasts\, who might better understand your specific interests and social style.\nJoin us in the cozy cafe where Appsterdam was born\, at an earlier than usual time\, to enjoy their legendary terrace and its ongoing attempts to comply with an ever-shifting landscape of rules — something many App Makers will understand!\nYes\, even after ten long years and a pandemic\, this is still the place for you to meet your fellow Appsterdammers\, get to know members of the community\, meet a potential business partner\, bring your app to share with others\, exchange ideas with like-minded people... No talks are ever scheduled and everyone is always welcome to join.\nBe sure to ask the waitress/waiter about their seasonal beers and grab a snack to share with your friends. All Appsterdammers get 10% off the entire bill\, so order whatever you want to eat/drink. Then sit back and enjoy the company of your peers.\nThe day is always Wednesday. The place is always [Café Bax](http://www.cafebax.nl/). The time\, for now\, is 19:00.\nPlease note: It's a very casual event so people often don't RSVP or show up exactly on time. But don't fear\, you can always find Appsterdammers at this event! Not sure you're in the right place? Just ask the staff!
-DTSTART:20261223T190000
-DTEND:20261223T220000
+DTSTART:20261216T190000
+DTEND:20261216T220000
 LOCATION:Ten Katestraat 119\, Amsterdam
 CLASS:PUBLIC
 STATUS:CONFIRMED
 ORGANIZER;CN="Wesley de Groot":MAILTO:Wesley@appsterdam.rs
 ATTENDEE;PARTSTAT=ACCEPTED;RSVP=TRUE;CN="Wesley de Groot":MAILTO:Wesley@appsterdam.rs
+ATTENDEE;PARTSTAT=ACCEPTED;RSVP=TRUE;CN="Attendee 0":MAILTO:0@attendee.appsterdam.rs
 CATEGORIES:Appsterdam Events
-URL:https://meetup.com/appsterdam/events/312986144
+URL:https://meetup.com/appsterdam/events/312986140
 END:VEVENT
 BEGIN:VEVENT
 UID:1f92650b338d740ecbac1afb1c510bde@events.appsterdam.rs
